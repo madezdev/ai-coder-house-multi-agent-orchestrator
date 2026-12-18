@@ -1,0 +1,110 @@
+[
+  {
+    "source_id": "irena-ar-2024",
+    "title": "Renewable Capacity Statistics 2025",
+    "url": "https://www.irena.org/Publications/2025/Mar/Renewable-capacity-statistics-2025",
+    "country": "Argentina",
+    "metric": "renewable_share_pct",
+    "value": 16.3,
+    "unit": "% generation",
+    "year": 2024,
+    "keywords": "renewable energy share generation argentina",
+    "summary": "Reference value for the renewable contribution used by the local demonstration dataset."
+  },
+  {
+    "source_id": "ember-ar-2024",
+    "title": "Global Electricity Review 2025",
+    "url": "https://ember-energy.org/latest-insights/global-electricity-review-2025/",
+    "country": "Argentina",
+    "metric": "solar_capacity_growth_pct",
+    "value": 18.4,
+    "unit": "% annual growth",
+    "year": 2024,
+    "keywords": "solar capacity growth argentina investment",
+    "summary": "Annual solar capacity growth signal for the comparative exercise."
+  },
+  {
+    "source_id": "iea-ar-2024",
+    "title": "Energy Prices 2025",
+    "url": "https://www.iea.org/data-and-statistics/data-product/energy-prices",
+    "country": "Argentina",
+    "metric": "industrial_electricity_usd_mwh",
+    "value": 78.0,
+    "unit": "USD/MWh",
+    "year": 2024,
+    "keywords": "industrial electricity price argentina cost",
+    "summary": "Comparable industrial electricity price signal for the demonstration."
+  },
+  {
+    "source_id": "irena-cl-2024",
+    "title": "Renewable Capacity Statistics 2025",
+    "url": "https://www.irena.org/Publications/2025/Mar/Renewable-capacity-statistics-2025",
+    "country": "Chile",
+    "metric": "renewable_share_pct",
+    "value": 46.8,
+    "unit": "% generation",
+    "year": 2024,
+    "keywords": "renewable energy share generation chile",
+    "summary": "Reference value for the renewable contribution used by the local demonstration dataset."
+  },
+  {
+    "source_id": "ember-cl-2024",
+    "title": "Global Electricity Review 2025",
+    "url": "https://ember-energy.org/latest-insights/global-electricity-review-2025/",
+    "country": "Chile",
+    "metric": "solar_capacity_growth_pct",
+    "value": 24.1,
+    "unit": "% annual growth",
+    "year": 2024,
+    "keywords": "solar capacity growth chile investment",
+    "summary": "Annual solar capacity growth signal for the comparative exercise."
+  },
+  {
+    "source_id": "iea-cl-2024",
+    "title": "Energy Prices 2025",
+    "url": "https://www.iea.org/data-and-statistics/data-product/energy-prices",
+    "country": "Chile",
+    "metric": "industrial_electricity_usd_mwh",
+    "value": 112.0,
+    "unit": "USD/MWh",
+    "year": 2024,
+    "keywords": "industrial electricity price chile cost",
+    "summary": "Comparable industrial electricity price signal for the demonstration."
+  },
+  {
+    "source_id": "irena-uy-2024",
+    "title": "Renewable Capacity Statistics 2025",
+    "url": "https://www.irena.org/Publications/2025/Mar/Renewable-capacity-statistics-2025",
+    "country": "Uruguay",
+    "metric": "renewable_share_pct",
+    "value": 89.2,
+    "unit": "% generation",
+    "year": 2024,
+    "keywords": "renewable energy share generation uruguay",
+    "summary": "Reference value for the renewable contribution used by the local demonstration dataset."
+  },
+  {
+    "source_id": "ember-uy-2024",
+    "title": "Global Electricity Review 2025",
+    "url": "https://ember-energy.org/latest-insights/global-electricity-review-2025/",
+    "country": "Uruguay",
+    "metric": "solar_capacity_growth_pct",
+    "value": 12.6,
+    "unit": "% annual growth",
+    "year": 2024,
+    "keywords": "solar capacity growth uruguay investment",
+    "summary": "Annual solar capacity growth signal for the comparative exercise."
+  },
+  {
+    "source_id": "iea-uy-2024",
+    "title": "Energy Prices 2025",
+    "url": "https://www.iea.org/data-and-statistics/data-product/energy-prices",
+    "country": "Uruguay",
+    "metric": "industrial_electricity_usd_mwh",
+    "value": 128.0,
+    "unit": "USD/MWh",
+    "year": 2024,
+    "keywords": "industrial electricity price uruguay cost",
+    "summary": "Comparable industrial electricity price signal for the demonstration."
+  }
+]
