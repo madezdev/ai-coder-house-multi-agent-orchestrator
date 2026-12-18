@@ -22,7 +22,7 @@ jobs:
       - name: Lint
         run: uv run ruff check .
       - name: Test
-        run: uv run pytest
+        run: uv run python -m pytest
       - name: Run delegation demo
         run: uv run python main.py --demo --json
 
