@@ -1,6 +1,6 @@
 # Multi-Agent Research Orchestrator
 
-[![CI](https://github.com/madezdev/multi-agent-research-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/madezdev/multi-agent-research-orchestrator/actions/workflows/ci.yml)
+[![CI](https://github.com/madezdev/ai-coder-house-multi-agent-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/madezdev/ai-coder-house-multi-agent-orchestrator/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
 [![LangGraph](https://img.shields.io/badge/LangGraph-1.3.4-1C3C3C.svg)](https://pypi.org/project/langgraph/)
 
@@ -79,8 +79,8 @@ El supervisor no acepta una conclusión por autoridad del especialista. La inves
 Requiere Python 3.11 a 3.14 y [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/madezdev/multi-agent-research-orchestrator.git
-cd multi-agent-research-orchestrator
+git clone https://github.com/madezdev/ai-coder-house-multi-agent-orchestrator.git
+cd ai-coder-house-multi-agent-orchestrator
 uv sync --all-groups
 ```
 
@@ -114,7 +114,7 @@ supervisor:researcher → researcher → supervisor:analyst → analyst → supe
 
 ```bash
 uv run ruff check .
-uv run pytest
+uv run python -m pytest
 uv run python main.py --demo --json
 ```
 
